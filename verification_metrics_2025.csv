@@ -1,0 +1,7 @@
+Event,Forecast model,Threshold (mm/day),Hits,Misses,False alarms,CSI,POD,FAR,ETS
+Heavy rain,Raw NWP,64.5,17,26,26,0.246,0.395,0.605,0.236
+Heavy rain,Global correction,64.5,10,33,8,0.196,0.233,0.444,0.19
+Heavy rain,Regime-aware correction,64.5,13,30,6,0.265,0.302,0.316,0.259
+Very heavy rain,Raw NWP,115.6,1,6,6,0.077,0.143,0.857,0.075
+Very heavy rain,Global correction,115.6,0,7,0,0.0,0.0,,0.0
+Very heavy rain,Regime-aware correction,115.6,0,7,0,0.0,0.0,,0.0
